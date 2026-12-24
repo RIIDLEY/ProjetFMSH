@@ -12,7 +12,7 @@ L'objectif de ce projet est de réaliser une infrastructure permettant d'envoyer
 
 ## Installation
 
-Il faut créer un nouvel utilisateur MySQL/MariaDB avec comme login : "stage_fmsh" et comme mot de passe : "YcqB)/)HRB7(.hZo"
+Il faut créer un nouvel utilisateur MySQL/MariaDB avec comme login : "stage_fmsh" et comme mot de passe : "votre_mot_de_passe" (à choisir, puis à reporter dans `Utils/credentials.php`)
 Par la suite lancez le script SQL DB.sql qui se trouve dans le dossier Utils.
 Il permet de créer la base de données ainsi que la table nécessaire.
 Déposez le répertoire contenant le site dans votre dossier qui permet de le lancer avec Apache.
@@ -32,8 +32,8 @@ Ces documents sont envoyé, traité et répertorié. Ils seront accessibles avec
 
 Pour la base de données
 * Login : stage_fmsh
-* Mot de passe : YcqB)/)HRB7(.hZo
+* Mot de passe : votre_mot_de_passe
 
 Login administration de l'infrastructure
 * Login : coucou
-* Mot de passe : coucou
+* Mot de passe : coucou (compte de démonstration, à changer)
